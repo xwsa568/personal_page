@@ -12,7 +12,7 @@ window.PROFILE = {
   research: "My research focuses on flow-based and one-step generative models for image and video generation, with an emphasis on generative model dynamics and stability.",
   // Newest first. Dates use YYYY-MM or YYYY-MM-DD.
   news: [
-    { date: "2026-12", text: 'Our paper "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation" has been accepted to AAAI 2027!', url: "https://openreview.net/forum?id=uGEb0hzqGg" }
+    { date: "2026-12", text: 'Our paper "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation" has been accepted to AAAI 2027!' }
   ],
   about: "I am a master’s student in the Department of Computer Science and Engineering at Korea University, working in the Multimodal Interactive Intelligence Laboratory (MIIL) under the supervision of Prof. Paul Hongsuck Seo. My current research explores flow-based image editing and the training dynamics and stability of one-step generative models.",
   education: [
@@ -34,7 +34,7 @@ window.PROFILE = {
       authors: "Geonhee Han, Youngseo Kim, Dohyun Kim, Sehwan Park, Seung Wook Kim, Paul Hongsuck Seo",
       venue: "AAAI 2027 · Accepted",
       year: "2027",
-      links: [{ label: "OpenReview", url: "https://openreview.net/forum?id=uGEb0hzqGg" }, { label: "PDF", url: "https://openreview.net/pdf?id=uGEb0hzqGg" }]
+      links: []
     },
     {
       title: "Image Diffusion Models Exhibit Emergent Temporal Propagation in Videos",
